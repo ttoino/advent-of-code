@@ -26,7 +26,7 @@ rec {
     };
 
   makeConfig = years: {
-    packages.${pkgs.stdenv.hostPlatform.system} = builtins.mapAttrs (
+    legacyPackages.${pkgs.stdenv.hostPlatform.system} = builtins.mapAttrs (
       year: days:
       builtins.listToAttrs (
         pkgs.lib.imap1 (

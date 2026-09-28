@@ -2,3 +2,13 @@
 build
 src/generated_*.rs
 target
+
+.direnv
+result
+result-*
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
