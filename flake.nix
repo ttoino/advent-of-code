@@ -31,6 +31,7 @@
     // (
       with lib;
       makeConfig {
+        "2026" = repeat 12 languages.rust;
         "2025" =
           with languages;
           (repeat 9 rust)
