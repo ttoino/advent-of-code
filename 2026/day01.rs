@@ -38,7 +38,7 @@ fn part2(input: &Input) -> usize {
         .map(|(k, v)| Reverse((v, *k)))
         .collect::<BinaryHeap<_>>();
 
-    sorted.pop().unwrap().0 .1 * sorted.pop().unwrap().0 .1 * sorted.pop().unwrap().0 .1
+    sorted.pop().unwrap().0.1 * sorted.pop().unwrap().0.1 * sorted.pop().unwrap().0.1
 }
 
 pub fn main() {

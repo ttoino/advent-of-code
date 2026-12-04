@@ -8,30 +8,22 @@ def parse(s: str) -> list[tuple[int, int, int, int]]:
 
 def part1(inp: list[tuple[int, int, int, int]]):
     return sum(
-        (
-            int(
-                a[0] >= a[2]
-                and a[1] <= a[3]
-                or (a[0] <= a[2] and a[1] >= a[3])
-            )
-            for a in inp
-        )
+        int(a[0] >= a[2] and a[1] <= a[3] or (a[0] <= a[2] and a[1] >= a[3]))
+        for a in inp
     )
 
 
 def part2(inp: list[tuple[int, int, int, int]]):
     return sum(
-        (
-            int(
-                len(
-                    set(range(a[0], a[1] + 1)).intersection(
-                        set(range(a[2], a[3] + 1))
-                    )
+        int(
+            len(
+                set(range(a[0], a[1] + 1)).intersection(
+                    set(range(a[2], a[3] + 1))
                 )
-                > 0
             )
-            for a in inp
+            > 0
         )
+        for a in inp
     )
 
 

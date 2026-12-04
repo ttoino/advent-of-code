@@ -2,15 +2,13 @@ import sys
 
 
 def part1(inp: list[list[str]]) -> int:
-    return sum((len(set(a)) == len(a) for a in inp))
+    return sum(len(set(a)) == len(a) for a in inp)
 
 
 def part2(inp: list[list[str]]) -> int:
     return sum(
-        (
-            len(set(a)) == len(a)
-            for a in (["".join(sorted(x)) for x in line] for line in inp)
-        )
+        len(set(a)) == len(a)
+        for a in (["".join(sorted(x)) for x in line] for line in inp)
     )
 
 

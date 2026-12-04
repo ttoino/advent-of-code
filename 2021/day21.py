@@ -40,7 +40,7 @@ def part1(inp: tuple[int, int]) -> int:
             p2_score += p2_pos + 1
         die_count += 3
         is_p1_turn = not is_p1_turn
-    return die_count * (p2_score if p2_score < p1_score else p1_score)
+    return die_count * (min(p1_score, p2_score))
 
 
 def part2(inp: tuple[int, int]) -> int:

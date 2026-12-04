@@ -11,7 +11,7 @@ def part1(inp: int):
         d[x, y] = ((x + 10) * y + serial_number) * (x + 10) // 100 % 10 - 5
         if x <= 298 and y <= 298:
             power = sum(
-                (d[x + px, y + py] for px in range(3) for py in range(3))
+                d[x + px, y + py] for px in range(3) for py in range(3)
             )
             if power > max_power:
                 max_power = power
@@ -34,8 +34,8 @@ def part2(inp: int):
             else:
                 d[x, y, size] = (
                     d[x, y, size - 1]
-                    + sum((d[x + dx, y + size - 1, 1] for dx in range(size)))
-                    + sum((d[x + size - 1, y + dy, 1] for dy in range(size)))
+                    + sum(d[x + dx, y + size - 1, 1] for dx in range(size))
+                    + sum(d[x + size - 1, y + dy, 1] for dy in range(size))
                     - d[x + size - 1, y + size - 1, 1]
                 )
             if d[x, y, size] > max_power:

@@ -19,7 +19,7 @@ def knot_hash(inp: str):
             skip_size += 1
     index %= 256
     l = l[-index:] + l[:-index]
-    return "".join((f"{ft.reduce(op.xor, c):02x}" for c in mit.chunked(l, 16)))
+    return "".join(f"{ft.reduce(op.xor, c):02x}" for c in mit.chunked(l, 16))
 
 
 def add_tuples(a, b):
@@ -31,11 +31,9 @@ def part1(inp: str) -> int:
         map(
             int,
             "".join(
-                (
-                    f"{int(x, base=16):04b}"
-                    for i in range(128)
-                    for x in knot_hash(f"{inp}-{i}")
-                )
+                f"{int(x, base=16):04b}"
+                for i in range(128)
+                for x in knot_hash(f"{inp}-{i}")
             ),
         )
     )
@@ -46,16 +44,14 @@ def part2(inp: str) -> int:
         map(
             int,
             "".join(
-                (
-                    f"{int(x, base=16):04b}"
-                    for i in range(128)
-                    for x in knot_hash(f"{inp}-{i}")
-                )
+                f"{int(x, base=16):04b}"
+                for i in range(128)
+                for x in knot_hash(f"{inp}-{i}")
             ),
         )
     )
     used = set(
-        ((x, y) for x in range(128) for y in range(128) if grid[x + y * 128])
+        (x, y) for x in range(128) for y in range(128) if grid[x + y * 128]
     )
     regions = 0
     while len(used) > 0:

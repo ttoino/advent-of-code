@@ -28,7 +28,7 @@ def part1(inp: list[str]) -> int:
 
 def part2(inp: list[str]) -> int:
     codes = inp
-    hashmap = tuple(({} for _ in range(256)))
+    hashmap = tuple({} for _ in range(256))
     for code in codes:
         if code[-1] == "-":
             hashmap[hash(code[:-1])].pop(code[:-1], None)

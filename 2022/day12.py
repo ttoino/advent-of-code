@@ -88,7 +88,7 @@ def part2(inp: list[list[str]]):
             elif i == "E":
                 end = (x, y)
                 grid[y][x] = "z"
-    return min((dijkstra(p, end) for p in start))
+    return min(dijkstra(p, end) for p in start)
 
 
 if __name__ == "__main__":

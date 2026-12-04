@@ -9,12 +9,12 @@ divisor = 0
 
 class Monkey:
     __slots__ = (
+        "false_monkey",
+        "inspections",
         "items",
         "operation",
         "test",
         "true_monkey",
-        "false_monkey",
-        "inspections",
     )
 
     def __init__(self, i: deque[int], op: str, d: int, t: int, f: int):
@@ -39,12 +39,12 @@ class Monkey:
 
 class Monkey_p2:
     __slots__ = (
+        "false_monkey",
+        "inspections",
         "items",
         "operation",
         "test",
         "true_monkey",
-        "false_monkey",
-        "inspections",
     )
 
     def __init__(self, i: deque[int], op: str, d: int, t: int, f: int):

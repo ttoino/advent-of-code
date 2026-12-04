@@ -41,7 +41,7 @@ def part2(inp: list[str]) -> int:
                     if lines[yy][x] == "*":
                         gears[x, yy].add(num)
     result = sum(
-        (ft.reduce(op.mul, gear) for gear in gears.values() if len(gear) == 2)
+        ft.reduce(op.mul, gear) for gear in gears.values() if len(gear) == 2
     )
     return result
 

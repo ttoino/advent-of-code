@@ -1,6 +1,6 @@
 import itertools as it
 import sys
-from typing import Iterable
+from collections.abc import Iterable
 
 
 def part1(inp: list[list[str]], start: Iterable[str] = "abcdefgh") -> str:

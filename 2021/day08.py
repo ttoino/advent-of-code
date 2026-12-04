@@ -49,7 +49,7 @@ def part2(inp: list[tuple[list[str], list[str]]]) -> int:
                 break
         digits[2] = len5[0]
         digits = dict(((frozenset(y), str(x)) for x, y in digits.items()))
-        o += int("".join((digits[frozenset(d)] for d in outputs)))
+        o += int("".join(digits[frozenset(d)] for d in outputs))
     return o
 
 

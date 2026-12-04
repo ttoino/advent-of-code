@@ -10,7 +10,7 @@ def part1(inp: list[list[int]]) -> int:
     result = 0
     for l in inp:
         ll = [l]
-        while not all((x == 0 for x in ll[-1])):
+        while not all(x == 0 for x in ll[-1]):
             ll.append([y - x for x, y in it.pairwise(ll[-1])])
         for l in ll[::-1]:
             result += l[-1]
@@ -21,7 +21,7 @@ def part2(inp: list[list[int]]) -> int:
     result = 0
     for l in inp:
         ll = [l]
-        while not all((x == 0 for x in ll[-1])):
+        while not all(x == 0 for x in ll[-1]):
             ll.append([y - x for x, y in it.pairwise(ll[-1])])
         prev = ll[-1][0]
         for l in ll[::-1]:

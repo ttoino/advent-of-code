@@ -65,7 +65,7 @@ def part2(inp: list[list[int]]):
     height = len(trees)
     width = len(trees[0])
     s = lambda x, y: score(trees, x, y, width, height)
-    return max((s(x, y) for x in range(width) for y in range(height)))
+    return max(s(x, y) for x in range(width) for y in range(height))
 
 
 if __name__ == "__main__":

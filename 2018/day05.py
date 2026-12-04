@@ -19,10 +19,8 @@ def part1(inp: str):
 
 def part2(inp: str):
     return min(
-        (
-            react("".join((c for c in inp if c.lower() != l)))
-            for l in ascii_lowercase
-        )
+        react("".join(c for c in inp if c.lower() != l))
+        for l in ascii_lowercase
     )
 
 

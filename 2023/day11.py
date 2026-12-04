@@ -6,13 +6,13 @@ def part1(inp: list[str]) -> int:
     universe = inp
     expanded_universe = []
     for line in universe:
-        if all((c == "." for c in line)):
+        if all(c == "." for c in line):
             expanded_universe.append(line)
         expanded_universe.append(line)
     universe = zip(*expanded_universe)
     expanded_universe = []
     for line in universe:
-        if all((c == "." for c in line)):
+        if all(c == "." for c in line):
             expanded_universe.append(line)
         expanded_universe.append(line)
     galaxies = set()
@@ -30,11 +30,11 @@ def part2(inp: list[str]) -> int:
     universe = inp
     expanded_rows = []
     for i, line in enumerate(universe):
-        if all((c == "." for c in line)):
+        if all(c == "." for c in line):
             expanded_rows.append(i)
     expanded_cols = []
     for i, line in enumerate(zip(*universe)):
-        if all((c == "." for c in line)):
+        if all(c == "." for c in line):
             expanded_cols.append(i)
     galaxies = set()
     for i, l in enumerate(universe):

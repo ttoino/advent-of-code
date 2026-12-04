@@ -7,7 +7,7 @@ def get_paths(path: list[str], graph: dict[str, set[str]]):
         return 1
     if current.islower():
         graph = {k: v - {current} for k, v in graph.items()}
-    return sum((get_paths(path + [n], graph) for n in graph[current]))
+    return sum(get_paths(path + [n], graph) for n in graph[current])
 
 
 def get_paths_p2(
@@ -33,10 +33,8 @@ def get_paths_p2(
                 for k, v in graph.items()
             }
     return sum(
-        (
-            get_paths_p2(path + [n], graph, visited_twice)
-            for n in graph[current.strip()]
-        )
+        get_paths_p2(path + [n], graph, visited_twice)
+        for n in graph[current.strip()]
     )
 
 

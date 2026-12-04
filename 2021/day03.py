@@ -22,7 +22,7 @@ def part2(inp: list[str]) -> int:
     l = list(ll)
     i = 0
     while len(l) > 1:
-        c = Counter((n[i] for n in l)).most_common(2)
+        c = Counter(n[i] for n in l).most_common(2)
         mcb = "1" if c[0][1] == c[-1][1] else c[0][0]
         l = list(filter(lambda x: x[i] == mcb, l))
         i += 1
@@ -30,7 +30,7 @@ def part2(inp: list[str]) -> int:
     l = list(ll)
     i = 0
     while len(l) > 1:
-        c = Counter((n[i] for n in l)).most_common(2)
+        c = Counter(n[i] for n in l).most_common(2)
         lcb = "0" if c[0][1] == c[-1][1] else c[-1][0]
         l = list(filter(lambda x: x[i] == lcb, l))
         i += 1

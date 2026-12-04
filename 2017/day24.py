@@ -8,12 +8,10 @@ def brute_force(
     if len(available) == 0:
         return total
     return max(
-        (
-            brute_force(
-                components - {c}, c[0] if c[1] == n else c[1], total + sum(c)
-            )
-            for c in available
+        brute_force(
+            components - {c}, c[0] if c[1] == n else c[1], total + sum(c)
         )
+        for c in available
     )
 
 
@@ -31,15 +29,13 @@ def brute_force_length(
     if len(available) == 0:
         return (length, total)
     return max(
-        (
-            brute_force_length(
-                components - {c},
-                c[0] if c[1] == n else c[1],
-                total + sum(c),
-                length + 1,
-            )
-            for c in available
+        brute_force_length(
+            components - {c},
+            c[0] if c[1] == n else c[1],
+            total + sum(c),
+            length + 1,
         )
+        for c in available
     )
 
 

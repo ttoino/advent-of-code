@@ -3,19 +3,17 @@ import sys
 
 
 def part1(inp: list[list[int]]) -> int:
-    return sum((max(i) - min(i) for i in inp))
+    return sum(max(i) - min(i) for i in inp)
 
 
 def part2(inp: list[list[int]]) -> int:
     return sum(
-        (
-            max(c) // min(c)
-            for c in (
-                c
-                for i in inp
-                for c in it.combinations(i, 2)
-                if max(c) % min(c) == 0
-            )
+        max(c) // min(c)
+        for c in (
+            c
+            for i in inp
+            for c in it.combinations(i, 2)
+            if max(c) % min(c) == 0
         )
     )
 

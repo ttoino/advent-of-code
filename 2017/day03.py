@@ -19,11 +19,9 @@ def part2(inp: int) -> int:
     while True:
         current = (current[0] + 1, current[1])
         d[current] = sum(
-            (
-                d.get((current[0] + dx, current[1] + dy), 0)
-                for dx in range(-1, 2)
-                for dy in range(-1, 2)
-            )
+            d.get((current[0] + dx, current[1] + dy), 0)
+            for dx in range(-1, 2)
+            for dy in range(-1, 2)
         )
         if d[current] > n:
             return d[current]
@@ -31,11 +29,9 @@ def part2(inp: int) -> int:
             while True:
                 current = (current[0] + dirs[i][0], current[1] + dirs[i][1])
                 d[current] = sum(
-                    (
-                        d.get((current[0] + dx, current[1] + dy), 0)
-                        for dx in range(-1, 2)
-                        for dy in range(-1, 2)
-                    )
+                    d.get((current[0] + dx, current[1] + dy), 0)
+                    for dx in range(-1, 2)
+                    for dy in range(-1, 2)
                 )
                 if d[current] > n:
                     return d[current]

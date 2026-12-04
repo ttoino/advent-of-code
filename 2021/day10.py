@@ -42,7 +42,7 @@ def part1(inp: list[str]) -> int:
 
 def part2(inp: list[str]) -> int:
     scores = map(error_score_p2, inp)
-    scores = sorted((s for s in scores if s))
+    scores = sorted(s for s in scores if s)
     return scores[len(scores) // 2]
 
 

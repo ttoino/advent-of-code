@@ -21,7 +21,7 @@ def parse_p2(l: list[int]) -> tuple[list[int], int]:
         l[entries:],
         sum(l[:entries])
         if children_count == 0
-        else sum((children[i] for i in l[:entries])),
+        else sum(children[i] for i in l[:entries]),
     )
 
 

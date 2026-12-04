@@ -33,7 +33,7 @@ def part2(inp: str) -> str:
             skip_size += 1
     index %= 256
     l = l[-index:] + l[:-index]
-    return "".join((f"{ft.reduce(op.xor, c):02x}" for c in mit.chunked(l, 16)))
+    return "".join(f"{ft.reduce(op.xor, c):02x}" for c in mit.chunked(l, 16))
 
 
 if __name__ == "__main__":

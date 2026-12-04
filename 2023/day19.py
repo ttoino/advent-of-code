@@ -22,7 +22,7 @@ def parse(i: str) -> tuple[dict[str, list], set[tuple[int, int, int, int]]]:
         for l in rules.splitlines()
     }
     parts = {
-        tuple((int(n.split("=")[1]) for n in part[1:-1].split(",")))
+        tuple(int(n.split("=")[1]) for n in part[1:-1].split(","))
         for part in parts.splitlines()
     }
     return rules, parts

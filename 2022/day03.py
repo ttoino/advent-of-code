@@ -11,26 +11,22 @@ def parse(s: str) -> list[str]:
 
 def part1(inp: list[str]):
     return sum(
-        (
-            ascii_letters.index(
-                i[
-                    SequenceMatcher(
-                        None, i[: len(i) // 2], i[len(i) // 2 :]
-                    ).find_longest_match()[0]
-                ]
-            )
-            + 1
-            for i in inp
+        ascii_letters.index(
+            i[
+                SequenceMatcher(
+                    None, i[: len(i) // 2], i[len(i) // 2 :]
+                ).find_longest_match()[0]
+            ]
         )
+        + 1
+        for i in inp
     )
 
 
 def part2(inp: list[str]):
     return sum(
-        (
-            ascii_letters.index(next(iter(set.intersection(*map(set, l))))) + 1
-            for l in mit.chunked(inp, 3)
-        )
+        ascii_letters.index(next(iter(set.intersection(*map(set, l))))) + 1
+        for l in mit.chunked(inp, 3)
     )
 
 
