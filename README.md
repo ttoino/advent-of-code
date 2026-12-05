@@ -8,7 +8,7 @@ I do this mostly for fun, and as such don't expect any optimal solutions, just o
 
 | Year |              Language              | Completion |
 | :--- | :--------------------------------: | ---------: |
-| 2026 |                Rust                |        8 ★ |
+| 2026 |                Rust                |       10 ★ |
 | 2025 |          Rust / MiniZinc           |       24 ★ |
 | 2024 | [It's complicated](2024#languages) |       37 ★ |
 | 2023 |               Python               |       31 ★ |
